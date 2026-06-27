@@ -1,2 +1,2 @@
 # ART-STVG
-[ECCV 2026] Towards Long-Form Spatio-Temporal Video Grounding
+Code will be released soon.
